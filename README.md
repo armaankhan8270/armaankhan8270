@@ -1,22 +1,24 @@
+
 <!-- HEADER -->
 <div align="center">
 
 # 👋 I'm Armaan Khan Tufail
 
-### **Senior Data Engineer · Agentic AI Architect · Full-Stack Systems Builder**
+### **Data & AI Engineer @ Xoriant · Agentic AI Architect · Full-Stack Systems Builder**
 
-*I don't just build pipelines. I build systems that think, heal, and deliver.*
+*2.6+ years solving complex data problems and shipping production AI-led products — from raw ingestion to Snowflake/Databricks, LangGraph agents, FastAPI backends, and React frontends.*
 
 <br/>
 
 [![SnowPro Core](https://img.shields.io/badge/❄️_SnowPro_Core-Certified-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)](https://www.snowflake.com/en/)
 [![SnowPro GenAI](https://img.shields.io/badge/🤖_SnowPro_GenAI-Certified-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)](https://www.snowflake.com/en/)
 [![Claude Code](https://img.shields.io/badge/⚡_Claude_Code-Certified-D97706?style=for-the-badge&logo=anthropic&logoColor=white)](https://www.anthropic.com/)
+[![Full-Stack React](https://img.shields.io/badge/⚛️_Full--Stack_React-Certified-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://www.coursera.org/)
 
 <br/>
 
 <!-- Typing SVG -->
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F59E0B&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=Data+Engineer+%7C+AI+Systems+Builder;Building+platforms+where+data+thinks+for+itself)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F59E0B&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=100&lines=Data+%26+AI+Engineer+%40+Xoriant+%7C+2.6%2B+Years+Experience;Snowflake+%7C+Databricks+%7C+Python+%7C+LangGraph+%7C+Full-Stack;End-to-End+Data+Platforms+%26+Production+AI+Agents)
 
 </div>
 
@@ -26,332 +28,269 @@
 
 ## 💡 What I Actually Do
 
-> **Most data engineers move data from A to B.**
-> **I build platforms where data moves, transforms, documents, and serves itself — autonomously.**
+> **Most engineers own one slice of the stack — either pipelines, models, APIs, or UI.**
+> **I own the entire lifecycle: raw data → governed warehouse/lakehouse → stateful AI agents → production web apps.**
 
-I architect **end-to-end intelligent data platforms** that solve three problems every
-enterprise silently suffers from:
+Whether it's a broken enterprise data pipeline, a runaway cloud bill, or an AI agent that needs to reason over terabytes of real business data, I architect and ship complete, production-ready solutions:
 
-| 🔴 Problem | ✅ How I Solve It |
+| 🔴 The Problem | ✅ How I Solve It End-to-End |
 |---|---|
-| Silent pipeline failures with zero observability | Airflow SLA monitoring + automated recovery + SNS alerting |
-| Manual documentation that goes stale in weeks | Claude Code agents that auto-generate docs on every schema change |
-| Disconnected layers — warehouse never talks to the app | Full-stack ownership: Snowflake → dbt → FastAPI → React |
-
-**The result?** Self-healing, AI-native data ecosystems that reduce engineering overhead
-and maximize business intelligence velocity.
+| **Messy, fragmented enterprise data** | Medallion architectures (Bronze/Silver/Gold), CDC & SCD Type 2 pipelines across **Snowflake, Databricks, PySpark, dbt, and Airflow** |
+| **AI agents hallucinating or failing in production** | Stateful **LangGraph** multi-agent workflows, hybrid Vector + SQL metadata RAG, **Snowflake Cortex AI**, MCP tool servers, and strict guardrails |
+| **Silent pipeline failures & runaway cloud bills** | Airflow SLA monitoring, dbt data contracts, automated anomaly detection, clustering/query tuning, and **Snowflake FinOps** |
+| **Disconnected data — warehouse never reaches the user** | Full-stack delivery: **FastAPI / Node.js** microservices + **Redis / Celery** + **React / Next.js** dashboards and AI copilots |
 
 ---
 
 <br/>
 
-# 🏗️ Architecture I Build
+## 🏗️ End-to-End Architecture I Build
 
-> **From Raw Data → Intelligent AI Products**
+> **From Raw Data & Unstructured Docs → Governed Cloud Platforms → Production AI Agents & Apps**
 
 ```text
 🌍 DATA SOURCES
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-APIs • Files • CDC • Kafka • Event Streams
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+REST APIs • OLTP DBs (CDC) • Kafka Streams • S3/ADLS • PDFs & Unstructured Docs
 
-                │
-                ▼
+                        │
+                        ▼
 
-⚡ INGESTION
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Airflow • AWS Lambda • S3
-EventBridge • Kafka
+⚡ INGESTION & ORCHESTRATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Python • Apache Airflow • AWS Lambda • S3 • EventBridge • Kafka • Snowpipe
 
-                │
-                ▼
+                        │
+                        ▼
 
-❄️ DATA PLATFORM
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Snowflake
+❄️ DATA WAREHOUSE & LAKEHOUSE LAYER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+        SNOWFLAKE                         DATABRICKS / SPARK
+  • Snowpark & Python               • PySpark & Delta Lake
+  • Streams, Tasks & Dynamic Tables • Medallion Architecture
+  • Clustering, Time Travel, FinOps • Distributed ETL / ELT
+  • dbt Core, Star Schema, SCD Type 2, Data Contracts & Tests
 
-Landing
-   ↓
-Staging
-   ↓
-Conformed
-   ↓
-Presentation
+                        │
+          ┌─────────────┴─────────────┐
+          ▼                           ▼
 
-✨ Dynamic Tables
-✨ Streams & Tasks
-✨ Zero Copy Cloning
-✨ Time Travel
-✨ Clustering
+🧠 AGENTIC AI & ORCHESTRATION      🔍 CONTEXT & RETRIEVAL LAYER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+• LangGraph (Stateful Graphs)      • Snowflake Cortex AI & Cortex Search
+• Multi-Agent Workflows            • Hybrid RAG (Vectors + SQL Metadata)
+• Tool Calling & MCP Servers       • Semantic Layers & Row-Level Governance
+• Claude Code & Custom Skills      • OCR & Document Ingestion Pipelines
+• Human-in-the-Loop & Evals        • LLM Cost & Latency Routing
 
-                │
-      ┌─────────┴─────────┐
-      ▼                   ▼
+          └─────────────┬─────────────┘
+                        ▼
 
-🔄 TRANSFORM             🤖 AI ENGINEERING
-━━━━━━━━━━━━━━━         ━━━━━━━━━━━━━━━━━━━
-dbt                     Claude Code
-Star Schema             MCP Servers
-Snapshots               AI Agents
-Tests                   Automation
-Docs                    Skills
+🚀 BACKEND & API LAYER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FastAPI • Flask • Node.js • Express • Pydantic v2 • JWT / OAuth2 • Redis • Celery • WebSockets
 
-      └─────────┬─────────┘
-                ▼
+                        │
+                        ▼
 
-🧠 AI LAYER
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-Snowflake Cortex AI
+💻 FRONTEND & PRODUCT LAYER
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+React • Next.js • TypeScript • Vite • Tailwind CSS • Recharts • D3.js • MongoDB
+(Executive Analytics Dashboards • AI Copilots • Real-Time Operational Apps)
 
-• Vector Search
-• RAG
-• Summarization
-• Classification
-• Forecasting
-• Anomaly Detection
-
-                │
-                ▼
-
-🚀 API LAYER
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-FastAPI • Flask
-
-JWT • OAuth2
-
-Redis • Celery
-
-WebSockets
-
-                │
-                ▼
-
-💻 PRODUCTS
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-React • Next.js • Node.js
-
-MongoDB • Tailwind
-
-Analytics Dashboards
-
-AI Applications
-
-Real-Time Products
 ```
 
 ---
 
-## ⚙️ Tech Stack
+## ⚙️ Tech Stack Overview
 
 | 🏛 Layer | ⚡ Technologies |
-|-----------|----------------|
-| 🌍 Ingestion | Airflow • Lambda • S3 • Kafka • EventBridge |
-| ❄️ Warehouse | Snowflake • Streams • Tasks • Dynamic Tables |
-| 🔄 Transform | dbt • SQL • Star Schema |
-| 🤖 AI | Cortex AI • Claude Code • MCP • RAG |
-| 🚀 Backend | FastAPI • Flask • Redis • Celery |
-| 💻 Frontend | React • Next.js • Tailwind |
-| 📊 Visualization | Recharts • D3.js |
+| --- | --- |
+| ❄️ **Cloud Data Platforms** | Snowflake (Snowpark, Streams, Tasks, Dynamic Tables, Cortex AI) • Databricks • AWS (S3, Lambda, EventBridge) • Azure |
+| 🔄 **Data Engineering** | Python • SQL • PySpark • dbt Core • Apache Airflow • Apache Kafka • CDC • SCD Type 2 • Great Expectations |
+| 🤖 **AI & Agentic Systems** | LangGraph • LangChain • MCP Servers • Hybrid RAG • Snowflake Cortex Search • Claude Code • OpenAI • Evals & Guardrails |
+| 🚀 **Backend & APIs** | FastAPI • Flask • Node.js • Express • Pydantic v2 • JWT/OAuth2 • Redis • Celery • WebSockets • MongoDB |
+| 💻 **Frontend & Product** | React • Next.js • TypeScript • JavaScript • Vite • Tailwind CSS • Redux • Recharts • D3.js |
+| 🛠️ **DevOps & Engineering** | Docker • Kubernetes • GitHub Actions • dbt Slim CI • Git • Linux VPS • Vercel |
 
 ---
 
-> ### 🎯 Mission
-> **Building AI-native, cloud-scale data platforms that transform raw data into intelligent products.**
-
-
-
-<br/>
-
-## 🧰 The Arsenal
-
-<div align="center">
+## 🧰 The Full Arsenal
 
 ### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-### Data & Cloud
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
+### Data Engineering & Cloud
 
-### AI & Agentic Systems
-![Claude](https://img.shields.io/badge/Claude_Code-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+### AI, Agents & RAG
 
 ### Backend & APIs
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
 
 ### Frontend & Product
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-### DevOps & Tools
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
+### DevOps & Tooling
 
 ---
-
-<br/>
 
 ## 🔬 Featured Systems I've Built
 
 ---
 
-### 🤖 Claude Code Agentic dbt Pipeline Engine
-> *Multi-agent system that watches your warehouse, reads your schemas, and builds your dbt models — before you ask.*
+### 🤖 LangGraph & Claude Code Agentic Data Pipeline Engine
 
-**The Problem:** Manually scaffolding dbt models across hundreds of source tables introduces human error and kills delivery velocity.
+> *Stateful multi-agent system that monitors Snowflake schemas, builds dbt models, and validates everything before opening a PR.*
+
+**The Problem:** Manually scaffolding and maintaining dbt models across hundreds of evolving source tables slows down teams and introduces silent schema drift.
 
 **What I Built:**
-- Multi-agent orchestration via **Claude Code MCP servers** connecting directly to Snowflake system catalogs
-- Sub-agents infer column semantics and **auto-generate production-ready dbt staging models** with Jinja macros
-- Schema monitoring agent streams DDL changes via **Snowflake Streams** and triggers regeneration on drift
-- All outputs validated through a **dbt test runner agent** before PR creation
+
+* Stateful multi-agent orchestration using **LangGraph** and **Claude Code MCP servers** connected directly to Snowflake metadata catalogs
+* Schema monitoring agents watching **Snowflake Streams** for DDL changes and triggering automated dbt staging model + Jinja macro generation
+* Built-in **dbt test runner agent** and human-in-the-loop approval gates before any code reaches production
 
 **Impact:**
-✅ 70%+ reduction in scaffolding & documentation time
-✅ Zero schema drift failures through autonomous monitoring
-✅ Pipeline onboarding: days → under 2 hours
 
-text
+* ✅ **70%+ reduction** in dbt scaffolding and documentation time
+* ✅ Zero silent schema drift failures via autonomous monitoring
+* ✅ New source onboarding cut from days to **under 2 hours**
 
+`LangGraph` · `Python` · `Claude Code` · `MCP` · `Snowflake` · `dbt Core` · `GitHub Actions`
 
-`Claude Code` · `MCP` · `Snowflake` · `dbt Core` · `Python` · `GitHub Actions`
+---
+
+### 🧠 Enterprise RAG & Natural Language Data Assistant
+
+> *Production hybrid RAG over structured Snowflake warehouses and unstructured enterprise documents.*
+
+**The Problem:** Standard vector search hallucinates on outdated docs, while raw text-to-SQL fails when warehouses have ambiguous column names and complex joins.
+
+**What I Built:**
+
+* **LangChain / LangGraph** retrieval workflows combining dense vector embeddings with strict **SQL metadata filtering** (`tenant_id`, `status`, `effective_date`)
+* Natural language querying over governed **Snowflake** views with read-only roles, query timeouts, and row-level permission enforcement
+* Bulk OCR and document ingestion pipelines designed for multi-layout enterprise PDFs and records
+
+**Impact:**
+
+* ✅ **70% reduction** in ad-hoc analytical report generation time
+* ✅ Eliminated stale-document hallucinations through deterministic pre-filtering
+
+`LangGraph` · `LangChain` · `Snowflake Cortex` · `Python` · `Hybrid RAG` · `FastAPI`
+
+---
+
+### 💰 Snowflake Native FinOps & Cost Intelligence App
+
+> *Automated warehouse cost narratives, anomaly detection, and credit optimization — built end-to-end.*
+
+**The Problem:** Engineering and Finance teams lacked visibility into which queries, warehouses, and users were driving unexpected Snowflake spend.
+
+**What I Built:**
+
+* Sole developer of a **Snowflake Native FinOps Application** analyzing account usage, query history, and warehouse utilization
+* Integrated **Snowflake Cortex AI** to generate automated plain-English cost narratives and flag credit anomalies
+* Built a full-stack **React + Node.js** dashboard for interactive drill-downs and right-sizing recommendations
+
+**Impact:**
+
+* ✅ Projected **$35,000+ in annual cloud savings** through warehouse right-sizing and query optimization
+
+`Snowflake` · `Cortex AI` · `SQL` · `React` · `Node.js` · `FinOps`
 
 ---
 
 ### ⚡ FastAPI Analytical Microservice Platform
-> *Production-grade API layer sitting on top of Snowflake — with auth, caching, and async everything.*
 
-**The Problem:** Analysts and downstream apps needed sub-second, authenticated access to Snowflake analytics.
+> *Sub-second, authenticated API layer sitting on top of Snowflake — built for high-concurrency apps.*
+
+**The Problem:** Downstream applications and analysts needed fast, secure access to warehouse data without hammering Snowflake compute on every request.
 
 **What I Built:**
-- Fully async FastAPI service with `AsyncIO` + `Snowpark` for non-blocking warehouse queries
-- **JWT authentication (RS256)** with role-based access control — analyst tokens vs admin pipeline tokens
-- **Redis response caching** with TTL aligned to dbt refresh schedules (auto-invalidation on dbt completion)
-- Celery background queue for long-running queries → WebSocket job completion events
-- Pydantic v2 strict validation preventing malformed queries from hitting warehouse compute
+
+* Async **FastAPI** + `Snowpark` service with **JWT (RS256) RBAC** separating analyst tokens from admin pipeline tokens
+* **Redis response caching** synced to dbt refresh schedules with automatic cache invalidation
+* **Celery** background workers + **WebSockets** for long-running analytical jobs, plus **Pydantic v2** strict input validation
 
 **Impact:**
-✅ < 200ms P95 response time on cached endpoints
-✅ JWT RBAC eliminated unauthorized access across 3 teams
-✅ 500+ concurrent requests without credit spikes
 
-text
+* ✅ **< 200ms P95** response time on cached endpoints
+* ✅ Handled **500+ concurrent requests** without warehouse credit spikes
 
-
-`FastAPI` · `Pydantic v2` · `JWT/OAuth2` · `Redis` · `Celery` · `Snowpark` · `Docker`
+`FastAPI` · `Python` · `Snowpark` · `Pydantic v2` · `JWT/OAuth2` · `Redis` · `Celery` · `Docker`
 
 ---
 
-### ☁️ Airflow Multi-Source Cloud Pipeline
-> *Dynamic DAG factory that ingests from any source, validates everything, and fails loudly — never silently.*
+### 🔄 SubsTrack — End-to-End CDC & SCD Type 2 Pipeline
 
-**The Problem:** Processing high-frequency, multi-format payloads reliably with full observability and automated failure recovery.
+> *Incremental change data capture pipeline tracking full historical state changes from source to dashboard.*
+
+**The Problem:** Overwriting subscription tables destroys historical MRR, churn, and cohort state needed by Finance and Product teams.
 
 **What I Built:**
-- Modular Airflow DAGs via **TaskFlow API** with custom operators for Snowflake, S3, and REST sources
-- **Dynamic DAG generation** — single factory pattern generates source-specific DAGs from YAML manifest
-- Custom **Sensors** gating downstream tasks on S3 file arrival + row count validation via Great Expectations
-- **SLA miss callbacks** trigger SNS alerts + automatic Snowflake warehouse suspension on anomalies
+
+* Incremental Python CDC extractor with watermarking (`watermark.json`) feeding **Snowpipe** and **Snowflake Streams & Tasks**
+* **dbt Snapshots (SCD Type 2)** preserving full historical audit trails across RAW → STAGING → INTERMEDIATE → MARTS layers
+* Lightweight **FastAPI + HTML/CSS/JS** analytics dashboard avoiding heavy BI overhead
 
 **Impact:**
-✅ 100% pipeline observability — zero silent failures
-✅ Dynamic DAG factory: 60% less pipeline onboarding effort
-✅ SLA + auto-suspend: 40% reduction in runaway compute costs
 
-text
+* ✅ Zero data loss on incremental loads with complete point-in-time historical reporting
 
-
-`Airflow` · `AWS S3` · `Lambda` · `EventBridge` · `Snowflake` · `dbt` · `Great Expectations`
+`Python` · `Snowflake` · `Snowpipe` · `Streams & Tasks` · `dbt Snapshots` · `FastAPI`
 
 ---
 
-### 📊 GenAI Billing & Churn Analytics Engine
-> *Static dashboards tell you THAT customers churned. This tells you WHY — in plain English.*
+### ☁️ Airflow Multi-Source Cloud Pipeline & Real-Time Dashboards
 
-**The Problem:** Finance and CS teams had MRR/churn numbers but zero behavioral context behind them.
+> *Dynamic DAG factory + live WebSocket dashboards — zero silent failures, zero manual refreshes.*
 
 **What I Built:**
-- Processed **100,000+ customer transactions** with optimized `COPY INTO` and compressed Parquet targets
-- dbt subscription state models with **Type 2 SCD snapshots** tracking MRR movements and cohort retention
-- **Snowflake Cortex AI** (`COMPLETE`, `CLASSIFY_TEXT`, `SENTIMENT`) running directly inside dbt SQL models → automated churn narratives per customer
-- Flask API + React dashboard with role-based views for Finance, CS, and Executive stakeholders
+
+* Single **Airflow TaskFlow API** DAG factory generating source-specific pipelines from YAML configs, with S3 sensors, **Great Expectations** checks, and SNS SLA alerts + auto-suspend
+* **Next.js + React** real-time operational dashboards powered by **Node.js + Socket.IO** and **MongoDB TTL caching**
 
 **Impact:**
-✅ AI-generated executive churn narratives replaced raw metric rows
-✅ CS intervention response time: reduced 45%
-✅ 3 stakeholder personas served from a single pipeline
 
-text
+* ✅ **60% less** pipeline onboarding effort & **40% lower** runaway compute costs
+* ✅ **65% fewer** direct Snowflake queries across 50+ concurrent dashboard users
 
-
-`Snowflake` · `dbt` · `Cortex AI` · `Flask` · `React` · `MongoDB` · `Docker`
+`Airflow` · `AWS S3` · `Lambda` · `Snowflake` · `Great Expectations` · `Next.js` · `Node.js` · `Socket.IO` · `MongoDB`
 
 ---
 
-### 🌐 Real-Time Analytics Dashboard
-> *Live WebSocket dashboards consuming Snowflake metrics — no page refreshes, no polling loops.*
+## 💼 Experience (2.6+ Years)
 
-**The Problem:** Internal teams needed live operational dashboards without expensive warehouse polling.
+### 🏢 Data & AI Engineer — Xoriant
 
-**What I Built:**
-- **Next.js + React** frontend with **Socket.IO** real-time metric streaming from Node.js/Express backend
-- **MongoDB operational cache** with TTL indexes aligned to pipeline refresh windows — 65% fewer warehouse hits
-- JWT auth with refresh token rotation + role-based component rendering
-- Reusable **Recharts + D3.js** visualization components consuming standardized API schemas
+**Current Role**
 
-**Impact:**
-✅ 100% elimination of manual dashboard refresh cycles
-✅ 65% reduction in Snowflake compute across 50+ concurrent users
-✅ 4 persona-specific views from a single codebase
-
-text
-
-
-`React` · `Next.js` · `Node.js` · `MongoDB` · `Socket.IO` · `Recharts` · `Tailwind CSS`
-
----
-
-<br/>
-
-## 💼 Experience
+* Architecting and delivering production **Snowflake, Databricks, Python, and Agentic AI** solutions for enterprise data workloads
+* Building stateful multi-agent systems using **LangGraph**, tool calling, MCP integrations, and hybrid RAG over governed enterprise data
+* Designing scalable ELT pipelines, warehouse performance & FinOps optimizations, and full-stack AI-powered applications
 
 ### 🏢 Data Engineer — LTIMindtree
+
 **Navi Mumbai, India · Aug 2024 – Apr 2026**
 
-- Architected production ELT pipelines with **Python, Snowflake, dbt, Airflow** delivering dimensional warehouses across multiple business domains
-- Built **FastAPI microservices** with JWT auth, async queries, Redis caching — **55% less direct warehouse queries**
-- Snowflake performance tuning (clustering keys, materialized views, query profiling, warehouse right-sizing) — **40% faster core analytical queries**
-- Embedded **Snowflake Cortex AI** directly inside SQL and Snowpark pipelines for classification, summarization, and anomaly detection
-- Used **Claude Code daily** — MCP servers, custom skills, sub-agents for pipeline debugging, dbt generation, and schema monitoring
-- CI/CD via GitHub Actions with dbt Slim CI, automated testing, and Docker deployments
+* Architected production ELT pipelines with **Python, Snowflake, dbt, and Airflow** powering dimensional warehouses across multiple business domains
+* Built **FastAPI microservices** with JWT auth, async queries, and Redis caching — reducing direct warehouse queries by **55%**
+* Led Snowflake performance tuning (clustering keys, query profiling, warehouse right-sizing) — **40% faster core analytical queries**
+* Built a **Snowflake Native FinOps App** with **Cortex AI** (projected **$35K+ annual savings**) and a **LangChain RAG** pipeline cutting ad-hoc reporting time by **70%**
+* Used **Claude Code**, MCP servers, and GitHub Actions (dbt Slim CI) for automated testing, schema monitoring, and Docker deployments
 
 ### 🏢 React Developer Intern — XZECT
-**Remote · May 2024 – Aug 2024**
 
-- Delivered 2 production **MERN stack dashboards** — 30% improvement in user engagement
-- Built reusable React component libraries with Redux — 20% faster feature delivery, 35% fewer integration defects
+**Remote · Jun 2024 – Sep 2024**
+
+* Delivered 2 production **MERN stack dashboards**, improving user engagement by **30%**
+* Built reusable React component libraries with Redux — **20% faster feature delivery** and **35% fewer integration defects**
+
+### 💻 Freelance Full-Stack Developer (MERN)
+
+**Self-Employed · Apr 2023 – Dec 2023**
+
+* Built and deployed end-to-end web applications, REST APIs, and responsive client dashboards using **React, Node.js, Express, and MongoDB**
 
 ---
-
-<br/>
 
 ## 🎓 Education
 
@@ -362,47 +301,23 @@ text
 
 ---
 
-<br/>
-
 ## 📊 GitHub Stats
 
-<div align="center">
-
-![Armaan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=armaankhan8270&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=armaankhan8270&layout=compact&theme=tokyonight&hide_border=true&langs_count=10)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=armaankhan8270&theme=tokyonight&hide_border=true)
-
-</div>
-
 ---
-
-<br/>
 
 ## 🤝 Let's Build Something Serious
 
-I'm available for **Data Engineering · AI Systems · Backend APIs · Full-Stack Analytics** roles.
+Available for **Data Engineering · Agentic AI Systems · Backend APIs · Full-Stack Analytics** collaborations and opportunities.
 
-<div align="center">
-
-| | |
-|---|---|
-| 📧 **Email** | [karmankkhan@gmail.com](mailto:karmankkhan@gmail.com) |
+|  |  |
+| --- | --- |
+| 🌐 **Portfolio** | [armaan-hub.vercel.app](https://armaan-hub.vercel.app) |
+| 📧 **Email** | [karmankkhan@gmail.com](https://www.google.com/search?q=mailto%3Akarmankkhan%40gmail.com) |
 | 💼 **LinkedIn** | [linkedin.com/in/armaankhan8270](https://linkedin.com/in/armaankhan8270) |
 | 💻 **GitHub** | [github.com/armaankhan8270](https://github.com/armaankhan8270) |
 
-<br/>
-
-*Open to: Full-Time · Contract · Consulting · Remote · Hybrid*
-
-</div>
+*Open to: High-Impact Engineering · Consulting · Architecture Reviews*
 
 ---
 
-<div align="center">
-
-**⚠️ Most engineers list tools. I architect outcomes.**
-
-</div>
-<br/>
+**⚡ Most engineers list tools. I architect end-to-end systems that ship.**
